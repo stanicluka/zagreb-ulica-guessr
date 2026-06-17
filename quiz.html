@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Major Streets Quiz | Zagreb Ulica Guessr</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </head>
+  <body class="quiz-body">
+    <div id="quiz-screen">
+      <header class="quiz-header">
+        <div class="header-section progress-section">
+          <span id="progress-count">0 / 0</span>
+          <span id="progress-percent">0%</span>
+        </div>
+
+        <div class="header-section prompt-section">
+          <span class="prompt-label">Click on</span>
+          <span id="prompt-name" class="prompt-name">...</span>
+          <button id="skip-btn" class="icon-button" type="button" title="Skip">
+            Skip
+          </button>
+        </div>
+
+        <div class="header-section controls-section">
+          <button id="reveal-btn" class="text-button" type="button">Reveal</button>
+          <span id="timer" class="timer">00:00</span>
+          <button id="exit-btn" class="icon-button" type="button" title="Exit">
+            X
+          </button>
+        </div>
+      </header>
+
+      <p id="feedback" class="feedback"></p>
+      <div id="map" class="map-container" aria-label="Zagreb streets map"></div>
+    </div>
+
+    <section id="end-screen" class="end-screen hidden">
+      <div class="end-card">
+        <h2>Quiz complete</h2>
+        <div id="end-stats"></div>
+        <h3>Missed streets</h3>
+        <ul id="missed-list"></ul>
+        <div class="end-actions">
+          <button id="retry-btn" class="button primary" type="button">
+            Retry missed
+          </button>
+          <button id="home-btn" class="button secondary" type="button">
+            Back home
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="js/quiz.js"></script>
+  </body>
+</html>

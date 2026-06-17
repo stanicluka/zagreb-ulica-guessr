@@ -1,0 +1,39 @@
+{
+  "built_at": "2026-06-17T23:35:30.869127+00:00",
+  "source": "OpenStreetMap via Overpass API",
+  "registry_source": "https://data.zagreb.hr/dataset/8e0bd4c4-4b6f-49b9-8327-f2ef9c213b05/resource/e232d55f-16f7-4310-bb30-ecdaf4b21066/download/rpj_ulica.csv",
+  "counts": {
+    "major": 742,
+    "residential": 3965,
+    "all_named": 4707,
+    "registry_total": 5086,
+    "registry_missing_in_osm": 613
+  },
+  "missing_in_osm_sample": [
+    "Aleja Hermanna Bollea",
+    "Alkarski put",
+    "Baošički odvojak I.",
+    "Baošički odvojak II.",
+    "Barutanski breg III.",
+    "Barutanski ogranak II.",
+    "Barutanski ogranak IV.",
+    "Barutanski ogranak V.",
+    "Bačurina ulica",
+    "Bebrinečki put",
+    "Bezgovec",
+    "Biokovske stube",
+    "Bizek I. - I. odvojak",
+    "Bizek I. - II. odvojak",
+    "Blagušina",
+    "Blažinov breg",
+    "Bogovićeva ulica",
+    "Bolmanska ulica",
+    "Brezina",
+    "Brloška ulica",
+    "Buhini",
+    "Bukevjanska ulica",
+    "Bukvinjak",
+    "Bukviček",
+    "Bunjaki"
+  ]
+}

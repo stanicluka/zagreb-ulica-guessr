@@ -1,0 +1,19 @@
+# Large raw/build artifacts (regenerate with scripts/build_geojson.py)
+data/raw/
+
+# Optional datasets not used by the live quiz yet
+data/streets-all.geojson
+data/streets-residential.geojson
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

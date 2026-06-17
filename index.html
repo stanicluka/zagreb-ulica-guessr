@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zagreb Ulica Guessr</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </head>
+  <body class="landing-body">
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1>Zagreb Ulica Guessr</h1>
+        <p>Learn Zagreb streets by clicking them on the map.</p>
+      </div>
+    </header>
+
+    <main class="container landing-main">
+      <section class="hero-card">
+        <h2>Seterra-style street quiz for Grad Zagreb</h2>
+        <p>
+          You get a street name in the header, then click the matching street on
+          the map. Use reveal to zoom in when you are stuck.
+        </p>
+      </section>
+
+      <section class="quiz-list">
+        <article class="quiz-card">
+          <h3>Major Streets</h3>
+          <p>Primary, secondary, tertiary, and other main roads in Zagreb.</p>
+          <p class="meta" id="major-count">Loading street count...</p>
+          <a class="button primary" href="quiz.html">Start quiz</a>
+        </article>
+
+        <article class="quiz-card disabled">
+          <h3>Residential Streets</h3>
+          <p>Coming soon after the major streets mode is complete.</p>
+          <p class="meta">Expand dataset with residential tier</p>
+          <span class="button disabled">Coming soon</span>
+        </article>
+
+        <article class="quiz-card disabled">
+          <h3>By Gradska četvrt</h3>
+          <p>Neighborhood-based quiz modes for focused practice.</p>
+          <p class="meta">Planned expansion</p>
+          <span class="button disabled">Coming soon</span>
+        </article>
+      </section>
+    </main>
+
+    <script>
+      fetch("data/streets-manifest.json")
+        .then((response) => response.json())
+        .then((manifest) => {
+          const count = manifest.counts?.major ?? "?";
+          document.getElementById("major-count").textContent = `${count} streets`;
+        })
+        .catch(() => {
+          document.getElementById("major-count").textContent =
+            "Run scripts/build_geojson.py first";
+        });
+    </script>
+  </body>
+</html>
